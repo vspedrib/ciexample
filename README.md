@@ -1,4 +1,4 @@
-# フォーク練習用Repository
+# seminar
 - edit
 - edit2
 - updated!
